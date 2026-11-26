@@ -6,6 +6,7 @@ Laboratorio web académico para modelar y analizar la energía solar mediante c�
 - Universidad Simón Bolívar.
 - Programa: Ingeniería Multimedia.
 - Asignatura: Cálculo Integral.
+- Docentes: Ing. Doris Barrera e Ing. Wilson Castellanos.
 - Integrantes:
   1. Sara Gáfaro Salamanca
   2. Leidy Stephania Delgado Galvis
