@@ -29,6 +29,7 @@ TEAM = [
     "Angel David Carrascal Claro",
     "Samuel David Jaimes Estrada",
 ]
+TEACHERS = ["Ing. Doris Barrera", "Ing. Wilson Castellanos"]
 
 TEXT = {
     "es": {
@@ -1539,6 +1540,7 @@ elif page == T["nav"][5]:
         Paragraph(T["institution"], styles["BodyText"]),
         Spacer(1, 8),
         Paragraph("<b>" + T["team"] + ":</b> " + " · ".join(TEAM), styles["BodyText"]),
+        Paragraph("<b>Docentes:</b> " + " · ".join(TEACHERS), styles["BodyText"]),
         Spacer(1, 14),
     ]
     report_table = Table(report_rows, colWidths=[7.2*cm, 8.2*cm])
@@ -1828,6 +1830,6 @@ elif page == T["nav"][6]:
 
 st.divider()
 st.markdown(
-    f'<div class="footer">Solar Lab – Integral Insights · {T["institution"]}<br>© Proyecto académico · Ingeniería Multimedia</div>',
+    f'<div class="footer">Solar Lab – Integral Insights · {T["institution"]}<br><strong>Docentes:</strong> {" · ".join(TEACHERS)}<br>© Proyecto académico · Ingeniería Multimedia</div>',
     unsafe_allow_html=True,
 )
